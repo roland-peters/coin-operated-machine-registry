@@ -1,0 +1,1 @@
+# coin-operated-machine-registry
